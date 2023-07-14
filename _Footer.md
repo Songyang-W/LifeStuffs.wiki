@@ -1,1 +1,1 @@
-hi this is wendy
+This is footer.
